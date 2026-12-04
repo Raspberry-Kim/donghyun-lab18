@@ -4,6 +4,7 @@
 - 바꾼 것: ‘수학적 원리’ 9절과 검사 이름 하나에서 엔진의 시간 단위를 ‘틱’이라 적음. README의 기술 표시 설명 한 구절. 규칙·능력치·기술·저장 형식 변경 없음.
 - 판 표시 확인: 우상단·바닥글 v0.29.
 - 실기기 미확인.
+- 공개 후: [v0.29 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.29) `a4ac8ad`. 보관: [Zenodo 24806134](https://zenodo.org/records/24806134), DOI `10.5281/zenodo.24806134`. 기존 태그 변경 0. 이 줄은 태그 뒤 문서 기록임.
 
 ## v0.28 · 2026-11-26 · 아이콘
 - 바꾼 것: `favicon.ico`·`favicon.png`·`apple-touch-icon.png`를 동현랭의 기본 포동이 아이콘으로 교체, 아이콘 주소 끝에 `?v=`. 규칙·능력치·기술·저장 형식 변경 없음.
