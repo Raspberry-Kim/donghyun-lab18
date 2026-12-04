@@ -1,4 +1,4 @@
-# 동현테 v0.28
+# 동현테 v0.29
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24133576.svg)](https://doi.org/10.5281/zenodo.24133576)
 
@@ -6,7 +6,7 @@
 
 [바로 하기](https://raspberry-kim.github.io/donghyun-lab18/) · [GitHub](https://github.com/Raspberry-Kim/donghyun-lab18)
 
-모든 판을 묶는 DOI는 [`10.5281/zenodo.24133576`](https://doi.org/10.5281/zenodo.24133576)이다. 이번 판은 [v0.28 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.28)이며 Zenodo 보관본은 위 개념 DOI의 최신 판에서 확인할 수 있다. 앞선 판은 [v0.16 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.16)·[Zenodo 보관본](https://zenodo.org/records/24226005)(DOI `10.5281/zenodo.24226005`), [v0.15 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.15)·[Zenodo 보관본](https://zenodo.org/records/24221442)(DOI `10.5281/zenodo.24221442`), [v0.14 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.14)·[Zenodo 보관본](https://zenodo.org/records/24184356)(DOI `10.5281/zenodo.24184356`), [v0.13 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.13)·[Zenodo 보관본](https://zenodo.org/records/24183790)(DOI `10.5281/zenodo.24183790`), [v0.12 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.12)·[Zenodo 보관본](https://zenodo.org/records/24159947)(DOI `10.5281/zenodo.24159947`), [v0.11 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.11)·[Zenodo 보관본](https://zenodo.org/records/24157838)(DOI `10.5281/zenodo.24157838`), [v0.10 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.10)·[Zenodo 보관본](https://zenodo.org/records/24152944)(DOI `10.5281/zenodo.24152944`)에 남아 있다.
+모든 판을 묶는 DOI는 [`10.5281/zenodo.24133576`](https://doi.org/10.5281/zenodo.24133576)이다. 이번 판은 [v0.29 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.29)이며 Zenodo 보관본은 위 개념 DOI의 최신 판에서 확인할 수 있다. 앞선 판은 [v0.16 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.16)·[Zenodo 보관본](https://zenodo.org/records/24226005)(DOI `10.5281/zenodo.24226005`), [v0.15 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.15)·[Zenodo 보관본](https://zenodo.org/records/24221442)(DOI `10.5281/zenodo.24221442`), [v0.14 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.14)·[Zenodo 보관본](https://zenodo.org/records/24184356)(DOI `10.5281/zenodo.24184356`), [v0.13 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.13)·[Zenodo 보관본](https://zenodo.org/records/24183790)(DOI `10.5281/zenodo.24183790`), [v0.12 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.12)·[Zenodo 보관본](https://zenodo.org/records/24159947)(DOI `10.5281/zenodo.24159947`), [v0.11 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.11)·[Zenodo 보관본](https://zenodo.org/records/24157838)(DOI `10.5281/zenodo.24157838`), [v0.10 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.10)·[Zenodo 보관본](https://zenodo.org/records/24152944)(DOI `10.5281/zenodo.24152944`)에 남아 있다.
 
 그 앞 판은 [v0.18 릴리스](https://github.com/Raspberry-Kim/donghyun-lab18/releases/tag/v0.18)·[Zenodo 보관본](https://zenodo.org/records/24237360)(DOI `10.5281/zenodo.24237360`)이다. v0.18은 v0.16에서 두 단계 올린 판이며 v0.17은 따로 공개하지 않았다.
 
@@ -31,6 +31,8 @@ v0.27의 [Zenodo 보관본](https://zenodo.org/records/24519526)은 DOI `10.5281
 v0.28에서는 브라우저 탭과 홈 화면의 아이콘이 동현랭의 기본 포동이 아이콘이다. 규칙·능력치·기술·저장 형식은 v0.27과 같다.
 
 v0.28의 [Zenodo 보관본](https://zenodo.org/records/24545834)은 DOI `10.5281/zenodo.24545834`이다.
+
+v0.29에서는 ‘수학적 원리’ 9절이 엔진의 시간 단위를 ‘틱’이라 적는다. 규칙·능력치·기술·저장 형식은 v0.28과 같다.
 
 v0.25에서는 출전하자마자 나던 배경 소리를 뺐다. 관중 웅성거림의 반복과 배경 선율이 없어져, 아무 동작도 없을 때에는 조용하다. 토스·타구·바운드 소리, 득점음·폴트음, 특수기술 효과음, 관중의 박수·환호·항의는 그대로다. 규칙·능력치·기술·저장 형식은 v0.24와 같다.
 
@@ -119,7 +121,7 @@ GB A는 X, GB B는 Z다. X는 가로로 미는 스트로크, Z는 아래에서 �
 
 특수기술이 받아들여지면 코트 상단에 선수·기술명과 준비/발동 상태가 약 1.6초 나타나고, 코트 가장자리에 기술 색 테두리가 두 번 맥동한다. 불꽃·혜성·시계·음표·발바닥·하트·표적 등 작은 상징과 입자가 효과를 알린다. 다음 타격을 기다리는 기술은 먼저 ‘준비’, 실제 사용 때 ‘발동’으로 구별한다. 실패한 입력에는 성공 연출이 없고 기존 상태 줄에 이유가 나온다. 카메라는 흔들리지 않으며 화면 전체를 덮는 섬광도 없다. 메뉴를 열면 연출도 멈춘다. 기술의 동작은 기기의 동작 줄이기 설정과 관계없이 같게 그린다. 동작을 줄여 보려면 주소 끝에 `?motion=reduce`를 붙이며, 이때는 상징과 표지만 정적으로 표시한다.
 
-기술이 걸려 있는 동안에는 코트에도 표시가 남는다. 준비한 기술은 발밑 고리, 울트라롱팔은 남은 횟수 점과 공까지 뻗는 팔, 리만가설은 예상 궤적과 십자 표식, 와루이지와나는 공 둘레 시계 고리, 컴온스펜서는 음표, 아잉뿌잉은 하트와 남은 시간 칸이다. 양재천범람은 공을 따라가는 물마루와 물에 잠긴 상대 코트, 브롬톤앞바퀴는 발밑 바퀴와 굴러간 자국, 오마이갓은 나란히 날아가는 하트 다섯 개(그림자는 진짜 공에만 있다), 백미취사완료는 상대 머리 위를 도는 고리와 비틀거리는 걸음이다. 불꽃·바람·드롭·사라지는 공은 공 자체에 꼬리와 깜박임이 붙는다. 코트 아래 기술 칸에는 ‘준비됨 · 다음 리턴’, ‘발동 중 · 남은 2번’처럼 상태가 적히고, 풀릴 때는 안내 줄에 알린다.
+기술이 걸려 있는 동안에는 코트에도 표시가 남는다. 준비한 기술은 발밑 고리, 울트라롱팔은 남은 횟수 점과 공까지 뻗는 팔, 리만가설은 예상 궤적과 십자 표식, 와루이지와나는 공 둘레 시계 고리, 컴온스펜서는 음표, 아잉뿌잉은 하트와 남은 시간 칸이다. 양재천범람은 공을 따라가는 물마루와 물에 잠긴 상대 코트, 브롬톤앞바퀴는 발밑 바퀴와 굴러간 자국, 오마이갓은 나란히 날아가는 하트 다섯 개(그림자는 진짜 공에만 있다), 백미취사완료는 상대 머리 위를 도는 고리와 비틀거리는 움직임이다. 불꽃·바람·드롭·사라지는 공은 공 자체에 꼬리와 깜박임이 붙는다. 코트 아래 기술 칸에는 ‘준비됨 · 다음 리턴’, ‘발동 중 · 남은 2번’처럼 상태가 적히고, 풀릴 때는 안내 줄에 알린다.
 
 뭉치의 **액슬로즈(S)**는 라켓을 머리 위에 들고 상체·골반을 반대로 흔드는 제자리 뱀춤이다. 상대 공이 네트를 넘으면 이동·타격 입력 없이 자동으로 구석에 리턴한다. 상대가 다시 넘기면 그 위치에 따라 다음 구석을 다시 고른다. 내 서브도 자동으로 넣고, 상대 서브는 유효한 첫 바운드를 확인한 뒤 받는다. 상대 실수로 내 포인트가 될 때까지 계속하며, 폴트·렛·내 실수 뒤에도 효과는 남는다.
 

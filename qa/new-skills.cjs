@@ -31,7 +31,7 @@ test('양재천범람: 상대 공에는 붙지 않고, 포인트가 끝나면 �
  m.effects.soaked=true;m.fault();assert.equal(m.effects.flood,true);assert.equal(m.effects.soaked,true);
  m.point(0,'t');assert.deepEqual(m.effects,{});
 });
-test('브롬톤앞바퀴: 닿지 않는 공으로 24걸음 굴러가 친다',()=>{
+test('브롬톤앞바퀴: 닿지 않는 공으로 24틱 굴러가 친다',()=>{
  let done=0;
  for(let seed=1;seed<400&&done<12;seed++){
   const m=fresh(IPPI,1,0,seed);m.skill(1);rally(m,{x:3.5,y:9,vx:0,vy:.5});
