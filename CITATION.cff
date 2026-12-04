@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 title: "Donghyunte (동현테): a fixed-view single-player tennis laboratory configured through Donghyun-lang"
 type: software
-version: "0.28"
+version: "0.29"
 doi: "10.5281/zenodo.24133576"
-date-released: "2026-11-26"
+date-released: "2026-12-04"
 authors:
   - family-names: Kim
     given-names: Dong Hyun
@@ -26,7 +26,8 @@ abstract: >-
   constants and hit rules of this independent implementation do not
   numerically match the original. In-app "Why Open?" and "Mathematical
   principles" pages explain the history of open tennis and the engine's
-  equations. Version 0.28 replaces the browser tab and home-screen icons
+  equations. Version 0.29 rewords one
+  section of the page, one README sentence and one test label. Version 0.28 replaced the browser tab and home-screen icons
   with the standard Podong icon of the Donghyunlang series. Version 0.27 kept
   the document tabs within the screen width
   in mobile Safari and Firefox and applied the ?motion=reduce marker before
