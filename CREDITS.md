@@ -8,5 +8,6 @@
 - **뭉치 동작**: 제공된 뱀춤 GIF의 팔·상체·골반 움직임을 참고하여 제자리 춤을 코드로 작성. GIF·영상 프레임·음악은 저장소와 배포물에 포함하지 않음. 액슬로즈·커트코베인은 게임 내 기술 이름이며 실제 인물의 행동이나 공식 제휴를 나타내지 않음.
 - **코드**: MIT, `LICENSE` 참조.
 - **글꼴**: Pretendard, Black Han Sans, Nanum Gothic Coding. 동봉한 OFL 문서 참조.
+- **띠의 ‘맅’ 글자**: 검은고딕에 없는 글자라, 같은 글꼴의 ㄹ·ㅣ·ㅌ 윤곽을 모아 만든 한 글자짜리 글꼴을 [동현맅](https://github.com/Raspberry-Kim/donghyun-lab25)에서 가져왔다(`fonts/DonghyunRit-Display.woff2`, SIL Open Font License 1.1).
 
 Nintendo Tennis 및 관련 원작의 권리는 각 권리자에게 있다. 비공식 팬 실험이며 공식 승인·후원·제휴를 표시하지 않는다.
